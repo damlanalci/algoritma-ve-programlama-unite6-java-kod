@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class karmasıksayı {
+    public static void main(String[] args) {
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Gerçel kısım (a): ");
+        double a = klavye.nextDouble();
+
+        System.out.print("Sanal kısım (b): ");
+        double b = klavye.nextDouble();
+
+        double r = Math.sqrt(a * a + b * b);
+        double theta = Math.atan2(b, a);
+
+        System.out.printf("Trigonometrik biçim: z = %.4f * (Cos(%.4f) + j*Sin(%.4f))%n", r, theta, theta);
+        System.out.printf("Üstel biçim: z = %.4f * e^(j*%.4f)%n", r, theta);
+
+        klavye.close();
+    }
+}
