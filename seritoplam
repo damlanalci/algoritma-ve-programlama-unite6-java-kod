@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class seritoplam {
+    public static void main(String[] args) {
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("N üst sınırını giriniz: ");
+        int n = klavye.nextInt();
+
+        double toplam = 0.0;
+        for (int i = 1; i <= n; i++) {
+            toplam += (double) (i + 4) / (i + 2);
+        }
+
+        System.out.printf("T1 toplamı = %.4f%n", toplam);
+        klavye.close();
+    }
+}
