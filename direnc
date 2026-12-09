@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class direnc {
+    public static void main(String[] args) {
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Direnç sayısını (n) giriniz: ");
+        int n = klavye.nextInt();
+
+        double seriToplam = 0.0;
+        double paralelTersToplam = 0.0;
+
+        for (int i = 1; i <= n; i++) {
+            System.out.print(i + ". direnç değerini (Ohm) giriniz: ");
+            double r = klavye.nextDouble();
+            seriToplam += r;
+            paralelTersToplam += 1.0 / r;
+        }
+
+        double paralelEsdeger = 1.0 / paralelTersToplam;
+
+        System.out.printf("Seri eşdeğer direnç: %.4f Ohm%n", seriToplam);
+        System.out.printf("Paralel eşdeğer direnç: %.4f Ohm%n", paralelEsdeger);
+
+        klavye.close();
+    }
+}
