@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class üstelfaktöriyel {
+    public static void main(String[] args) {
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Küçük bir pozitif tamsayı (n) giriniz: ");
+        int n = klavye.nextInt();
+
+        if (n < 1) {
+            System.out.println("Lütfen 1 veya daha büyük bir tamsayı giriniz.");
+        } else {
+            long sonuc = 1;
+            for (int taban = 2; taban <= n; taban++) {
+                sonuc = (long) Math.pow(taban, sonuc);
+            }
+            System.out.println(n + " sayısının üstel faktöriyeli = " + sonuc);
+        }
+
+        klavye.close();
+    }
+}
