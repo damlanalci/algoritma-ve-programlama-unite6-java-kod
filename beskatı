@@ -1,0 +1,14 @@
+import java.util.Scanner;
+
+public class beskatı {
+    public static void main(String[] args) {
+        int s;
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Tamsayı: ");
+        s = klavye.nextInt();
+
+        System.out.println((int) (((int) ((s * 2) / 10)) * 5));
+        klavye.close();
+    }
+}
