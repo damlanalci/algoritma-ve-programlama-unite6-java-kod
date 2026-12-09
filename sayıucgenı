@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class import java.util.Scanner;
+
+public class sayıucgenı {
+    public static void main(String[] args) {
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Satır sayısını giriniz: ");
+        int satir = klavye.nextInt();
+
+        for (int i = 1; i <= satir; i++) {
+            for (int j = i; j >= 1; j--) {
+                System.out.print(j + "\t");
+            }
+            System.out.println();
+        }
+
+        klavye.close();
+    }
+}
+
+
