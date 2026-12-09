@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class ödev {
+    public static void main(String[] args) {
+        int a, i;
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Pozitif tamsayı: ");
+        a = klavye.nextInt();
+
+        System.out.println(a + " tamsayısının tam bölenleri:");
+        for (i = 1; i <= a; i++) {
+            if (a % i == 0) {
+                System.out.println(i);
+            }
+        }
+
+        klavye.close();
+    }
+}
