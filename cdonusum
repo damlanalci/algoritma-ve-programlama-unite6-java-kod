@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class cdonusum {
+    public static void main(String[] args) {
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Celsius (°C) cinsinden sıcaklığı giriniz: ");
+        double c = klavye.nextDouble();
+
+        System.out.println("1- Fahrenheit (°F)");
+        System.out.println("2- Kelvin (K)");
+        System.out.print("Seçiminiz: ");
+        int secim = klavye.nextInt();
+
+        if (secim == 1) {
+            double f = c * 1.8 + 32;
+            System.out.printf("Sonuç: %.2f °F%n", f);
+        } else if (secim == 2) {
+            double k = c + 273.15;
+            System.out.printf("Sonuç: %.2f K%n", k);
+        } else {
+            System.out.println("Geçersiz seçim!");
+        }
+
+        klavye.close();
+    }
+}
