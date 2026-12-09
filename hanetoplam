@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class hanetoplam {
+    public static void main(String[] args) {
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Bir tamsayı giriniz: ");
+        int sayi = klavye.nextInt();
+
+        int gecici = Math.abs(sayi); // Negatif girilirse pozitif yapalım
+        int toplam = 0;
+
+        while (gecici > 0) {
+            toplam += gecici % 10; // Son basamağı ekle
+            gecici /= 10;        // Son basamağı sil
+        }
+
+        System.out.println("Haneleri toplamı: " + toplam);
+        klavye.close();
+    }
+}
