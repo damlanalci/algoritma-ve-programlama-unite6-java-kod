@@ -1,1 +1,1 @@
-# algoritma-ve-programlama-6.-nite-java-kod
+# algoritma-ve-programlama-unite6-java-kod. 
