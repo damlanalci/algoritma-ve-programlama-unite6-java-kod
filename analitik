@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class DogruDenklemi {
+    public static void main(String[] args) {
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("x1: ");
+        double x1 = klavye.nextDouble();
+        System.out.print("y1: ");
+        double y1 = klavye.nextDouble();
+
+        System.out.print("x2: ");
+        double x2 = klavye.nextDouble();
+        System.out.print("y2: ");
+        double y2 = klavye.nextDouble();
+
+        if (x1 == x2) {
+            System.out.printf("Doğru denklemi: x = %.2f%n", x1);
+        } else {
+            double m = (y2 - y1) / (x2 - x1);
+            double b = y1 - m * x1;
+            System.out.printf("Doğru denklemi: y = %.2fx + %.2f%n", m, b);
+        }
+
+        klavye.close();
+    }
+}
