@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class tamsayıtest {
+    public static void main(String[] args) {
+        float s;
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Bir sayı giriniz: ");
+        s = klavye.nextFloat();
+
+        if (s == (int) s) {
+            System.out.println("Tamsayı");
+        } else {
+            System.out.println("Tamsayı değil");
+        }
+
+        klavye.close();
+    }
+}
