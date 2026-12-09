@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class ebob {
+    public static int ebob(int x, int y) {
+        if (y == 0) {
+            return x;
+        } else {
+            return ebob(y, x % y);
+        }
+    }
+
+    public static void main(String[] args) {
+        int a, b;
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("1. tamsayı: ");
+        a = klavye.nextInt();
+        System.out.print("2. tamsayı: ");
+        b = klavye.nextInt();
+
+        System.out.printf("\nEBOB(%d,%d)=%d\n", a, b, ebob(a, b));
+        klavye.close();
+    }
+}
