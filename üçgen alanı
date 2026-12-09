@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class ödevgithub {
+    public static void main(String[] args) {
+        float a, h, alan;
+        Scanner klavye = new Scanner(System.in);
+
+        System.out.print("Kenar uzunlugunu giriniz (cm): ");
+        a = klavye.nextFloat();
+
+        System.out.print("Yuksekligi giriniz (cm): ");
+        h = klavye.nextFloat();
+
+        alan = (a * h) / 2;
+        System.out.printf("%nUcgenin alani (cm2): %.2f%n", alan);
+
+        klavye.close();
+    }
+}
